@@ -1,2 +1,2 @@
-# just-testing
-for practicing my skill
+# проект создан чтобы практиковаться
+
